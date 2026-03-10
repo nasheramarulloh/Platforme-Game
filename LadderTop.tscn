@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://LadderTop.gd" type="Script" id=1]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 31.9599, 7.43254 )
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 5.08857, 4.29364 )
+
+[node name="LadderTop" type="StaticBody2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource( 1 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2( -0.167488, 7.60963 )
+shape = SubResource( 1 )
+one_way_collision = true
+
+[node name="AboveChecker" type="Area2D" parent="."]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AboveChecker"]
+position = Vector2( 0.20924, -5.29364 )
+shape = SubResource( 2 )
+
+[connection signal="body_entered" from="AboveChecker" to="." method="_on_AboveChecker_body_entered"]
+[connection signal="body_exited" from="AboveChecker" to="." method="_on_AboveChecker_body_exited"]

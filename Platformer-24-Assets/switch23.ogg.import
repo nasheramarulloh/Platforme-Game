@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/switch23.ogg-8c5ccbfd5968f030024591d190f8212e.oggstr"
+
+[deps]
+
+source_file="res://Platformer-24-Assets/switch23.ogg"
+dest_files=[ "res://.import/switch23.ogg-8c5ccbfd5968f030024591d190f8212e.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
